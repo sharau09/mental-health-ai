@@ -33,7 +33,8 @@ mental_health_ai/
 │── README.md
 ▶️ How to Run the Project
 1️⃣ Clone the repository
-git clone https://github.com/sharau09/mental-health-ai/blob/main/README.md
+git clone https://github.com/sharau09/mental-health-ai.git
+cd mental-health-ai
 2️⃣ Install dependencies
 pip install pandas numpy scikit-learn streamlit
 3️⃣ Train the model
