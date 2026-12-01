@@ -1,62 +1,27 @@
-# mental-health-ai
-AI-based Mental Health Risk Detection system using NLP and behavioral data (sleep &amp; screen usage) to predict stress levels
-🚀 Project Overview
+# Wellbeing Text Classification — Educational Demo
 
-This project aims to detect early signs of stress or mental health risk in students by analyzing:
+A small Streamlit and scikit-learn experiment combining TF-IDF text features with sleep and screen-time inputs to demonstrate a basic classification workflow.
 
-📝 User text input (thoughts/messages)
-😴 Sleep duration
-📱 Screen time
+## What is implemented
+- TF-IDF vectorization fitted on the training split only.
+- Logistic Regression trained from `data.csv`.
+- Sleep and screen-time numeric features appended to sparse text features.
+- Streamlit interface for exploring the model output.
 
-The system classifies risk levels into:
-
-✅ Low
-⚡ Medium
-⚠️ High
-🧠 Technologies Used
-Python
-Scikit-learn
-Streamlit
-Pandas
-NumPy
-⚙️ Features
-🔍 Text analysis using NLP (TF-IDF)
-📊 Behavioral data analysis (sleep & screen time)
-🤖 Machine Learning model (classification)
-🖥️ Interactive web interface (Streamlit)
-🎨 Aesthetic and user-friendly UI
-📁 Project Structure
-mental_health_ai/
-│── app.py
-│── model.py
-│── data.csv
-│── README.md
-▶️ How to Run the Project
-1️⃣ Clone the repository
-git clone https://github.com/sharau09/mental-health-ai.git
-cd mental-health-ai
-2️⃣ Install dependencies
-pip install pandas numpy scikit-learn streamlit
-3️⃣ Train the model
+## Run locally
+```bash
+pip install -r requirements.txt
 python model.py
-4️⃣ Run the app
 streamlit run app.py
-📊 Example Output
-Input: "I feel very stressed and tired"
-Sleep: 4 hours
-Screen Time: 9 hours
+```
 
-👉 Output: High Risk ⚠️
+The training script writes `model.pkl` and `vectorizer.pkl` next to the source files. Keep these generated artifacts local unless you intentionally want to publish them.
 
-⚠️ Disclaimer
+## Critical limitation
+This is **not** a mental-health assessment, diagnosis, screening instrument, crisis service, or treatment recommendation. The included dataset is tiny and is not a clinically representative or validated sample. The predicted label reflects patterns in that dataset only; it must not be interpreted as a person's actual mental-health state. Do not enter identifying or highly sensitive personal information. For real concerns, consult a qualified professional.
 
-This project is for educational purposes only and does not provide medical diagnosis. It is intended as a support tool for early awareness.
+## Stack
+Python · Pandas · scikit-learn · TF-IDF · Streamlit
 
-💡 Future Improvements
-Add real dataset for better accuracy
-Improve model performance
-Deploy online (Streamlit Cloud / AWS)
-Add user login & tracking system
-
-💼 Author
-sharau jagtap
+## Author
+**Sharau Jagtap** · [GitHub](https://github.com/sharau09)
